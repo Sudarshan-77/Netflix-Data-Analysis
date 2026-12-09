@@ -1,6 +1,6 @@
 # NETFLIX_DATA_ANALYSIS_USING_PYTHON
 
-## 📌 Project Overview
+## Project Overview
 
 Analyzed the Netflix dataset sourced from Kaggle using Python, Pandas, Matplotlib, and Seaborn. Explored content trends, genres, countries, ratings, runtimes, and title growth through data cleaning, analysis, and visualization.
 
@@ -8,7 +8,7 @@ CChatGPT helped generate helps to generate the blueprint or structure of the que
 
 **Author:** Sudarshan
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 NETFLIX_DATA_ANALYSIS_USING_PYTHON/
@@ -25,7 +25,7 @@ NETFLIX_DATA_ANALYSIS_USING_PYTHON/
 └── .gitignore
 ```
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -34,7 +34,7 @@ NETFLIX_DATA_ANALYSIS_USING_PYTHON/
 - Seaborn
 - Jupyter Notebook
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze Netflix movies and TV shows.
 - Identify content distribution across countries.
